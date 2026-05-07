@@ -206,9 +206,42 @@ export default function Home() {
               <span>hello@muwang-pet.com</span>
             </div>
           </div>
-          <figure className="location-map" aria-label="沐汪宠物洗护店门店位置示意图">
-            <img src="/images/shop-location-map.png" alt="可爱清爽宠物店风格地图，使用爪印定位标记沐汪宠物洗护店" />
-          </figure>
+          <div className="store-map" aria-label="沐汪宠物洗护店门店位置与到店信息">
+            <div className="store-map-head">
+              <div>
+                <span className="map-kicker">门店位置</span>
+                <h3>陕西北路 1620 号</h3>
+              </div>
+              <span className="store-status">营业中 · 20:00 打烊</span>
+            </div>
+            <figure className="location-map">
+              <img src="/images/shop-location-map.png" alt="可爱清爽宠物店风格地图，使用爪印定位标记沐汪宠物洗护店" />
+              <figcaption className="map-pin">
+                <span className="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg></span>
+                <span>沐汪宠物洗护</span>
+              </figcaption>
+            </figure>
+            <div className="map-actions" aria-label="门店快捷操作">
+              <a className="map-action" href="https://uri.amap.com/search?keyword=上海市普陀区宜川路街道陕西北路1620号" target="_blank" rel="noreferrer">
+                <span className="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11 22 2l-8 19-3-8-8-2z"/></svg></span>
+                高德导航
+              </a>
+              <a className="map-action" href="tel:02188886688">
+                <span className="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.11 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.89.32 1.76.59 2.6a2 2 0 0 1-.45 2.11L8 9.68a16 16 0 0 0 6.32 6.32l1.25-1.25a2 2 0 0 1 2.11-.45c.84.27 1.71.47 2.6.59A2 2 0 0 1 22 16.92z"/></svg></span>
+                电话确认
+              </a>
+            </div>
+            <dl className="arrival-tips">
+              <div>
+                <dt>停车</dt>
+                <dd>门口临停 15 分钟，附近商场停车场步行约 3 分钟</dd>
+              </div>
+              <div>
+                <dt>到店</dt>
+                <dd>建议预约时间前 10 分钟到店，便于完成毛发和皮肤评估</dd>
+              </div>
+            </dl>
+          </div>
         </div>
         <BookingForm />
       </div>
