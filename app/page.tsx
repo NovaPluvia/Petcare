@@ -41,7 +41,7 @@ export default function Home() {
           <ul className="booking-list">
             <li>
               <span className="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 2v4M16 2v4M3 10h18"/><rect x="3" y="4" width="18" height="18" rx="2"/></svg></span>
-              <span>10:30、14:00、17:30 可预约</span>
+              <span>10:00、10:30、11:30、13:00、14:00、15:30、17:30、19:00 可预约</span>
             </li>
             <li>
               <span className="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg></span>

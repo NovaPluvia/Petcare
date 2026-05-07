@@ -37,6 +37,10 @@ export default function BookingForm() {
         </select>
       </div>
       <div className="field">
+        <label htmlFor="arrivalTime">预计到店时间</label>
+        <input id="arrivalTime" name="arrivalTime" type="datetime-local" required />
+      </div>
+      <div className="field">
         <label htmlFor="message">补充说明</label>
         <textarea
           id="message"
