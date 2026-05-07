@@ -425,6 +425,96 @@
       align-items: stretch;
     }
 
+    .testimonials-section {
+      background: var(--paper);
+      overflow: hidden;
+    }
+
+    .testimonials-inner {
+      position: relative;
+    }
+
+    .testimonial-carousel {
+      overflow: hidden;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: #fff;
+      box-shadow: var(--shadow);
+    }
+
+    .testimonial-track {
+      display: flex;
+      transition: transform 520ms ease;
+      will-change: transform;
+    }
+
+    .testimonial-slide {
+      flex: 0 0 100%;
+      padding: 30px;
+    }
+
+    .testimonial-card {
+      min-height: 260px;
+      display: grid;
+      align-content: space-between;
+      gap: 28px;
+      padding: 34px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, rgba(127, 200, 178, 0.18), rgba(247, 189, 95, 0.18));
+    }
+
+    .testimonial-service {
+      justify-self: start;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: #fff;
+      color: #2c7765;
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .testimonial-quote {
+      max-width: 900px;
+      margin: 0;
+      color: var(--ink);
+      font-size: clamp(24px, 3vw, 36px);
+      line-height: 1.35;
+      font-weight: 800;
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      color: var(--muted);
+    }
+
+    .testimonial-author strong {
+      color: var(--ink);
+      font-size: 18px;
+    }
+
+    .testimonial-controls {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .testimonial-controls button {
+      width: 34px;
+      height: 10px;
+      padding: 0;
+      border: 0;
+      border-radius: 999px;
+      background: rgba(25, 35, 43, 0.18);
+      cursor: pointer;
+    }
+
+    .testimonial-controls button.active {
+      background: var(--coral);
+    }
+
     .gallery-main,
     .gallery-stack div {
       min-height: 280px;
@@ -610,6 +700,20 @@
       .price-grid,
       .features {
         grid-template-columns: 1fr;
+      }
+
+      .testimonial-slide {
+        padding: 18px;
+      }
+
+      .testimonial-card {
+        min-height: 320px;
+        padding: 24px;
+      }
+
+      .testimonial-author {
+        display: grid;
+        gap: 2px;
       }
 
       .booking-panel,

@@ -1,4 +1,5 @@
 import BookingForm from "./BookingForm";
+import TestimonialsCarousel from "./TestimonialsCarousel";
 
 export default function Home() {
   return (
@@ -164,6 +165,8 @@ export default function Home() {
         </div>
       </div>
     </section>
+
+    <TestimonialsCarousel />
 
     <section className="section" id="environment">
       <div className="section-inner">
