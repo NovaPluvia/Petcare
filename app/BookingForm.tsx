@@ -2,7 +2,23 @@
 
 import type { FormEvent } from "react";
 
+function getDefaultArrivalTime(): string {
+  const tomorrowMorning = new Date();
+  tomorrowMorning.setDate(tomorrowMorning.getDate() + 1);
+  tomorrowMorning.setHours(9, 30, 0, 0);
+
+  const year = tomorrowMorning.getFullYear();
+  const month = String(tomorrowMorning.getMonth() + 1).padStart(2, "0");
+  const day = String(tomorrowMorning.getDate()).padStart(2, "0");
+  const hours = String(tomorrowMorning.getHours()).padStart(2, "0");
+  const minutes = String(tomorrowMorning.getMinutes()).padStart(2, "0");
+
+  return `${year}-${month}-${day}T${hours}:${minutes}`;
+}
+
 export default function BookingForm() {
+  const defaultArrivalTime = getDefaultArrivalTime();
+
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     alert("预约信息已提交，我们会尽快与您确认。");
@@ -38,7 +54,13 @@ export default function BookingForm() {
       </div>
       <div className="field">
         <label htmlFor="arrivalTime">预计到店时间</label>
-        <input id="arrivalTime" name="arrivalTime" type="datetime-local" required />
+        <input
+          id="arrivalTime"
+          name="arrivalTime"
+          type="datetime-local"
+          defaultValue={defaultArrivalTime}
+          required
+        />
       </div>
       <div className="field">
         <label htmlFor="message">补充说明</label>
